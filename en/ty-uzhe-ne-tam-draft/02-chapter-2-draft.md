@@ -1,4 +1,4 @@
-# Chapter 2. If I Was Not Needed by Mom, I Was Not Needed by the World
+# Chapter 2. If I Wasn't Needed by My Mom, I Wasn't Needed by the World
 
 For a small child, a mother is not simply one person among many.
 
@@ -40,7 +40,7 @@ Or:
 
 "Mom is saying cruel things right now, but they do not define who you are."
 
-A child cannot give himself that explanation. He believes the important adult.
+A child cannot give themselves that explanation. They believe the important adult.
 
 So an ordinary difficulty turns into the conclusion: "There is something wrong with me."
 
@@ -54,7 +54,7 @@ She wanted to die - so I was not good enough to make her want to stay.
 
 An adult understands that a child is not responsible for a parent's addiction or actions. But a small child reaches a different conclusion because they depend completely on the person closest to them.
 
-## I Had to Keep Mom in This World
+## I Had to Keep Mom Alive
 
 When I was about ten, my mother said while drunk that she was going to kill herself. She put on a nightgown and wanted to jump from the balcony on the fourth floor.
 
@@ -72,7 +72,7 @@ I did not understand what was happening. I did not know why Mom did not want to 
 
 Alongside it came guilt. She had already told me that I made her life harder and that it would be better if I had never been born. So perhaps it really was because of me?
 
-Now I understand that the adult is responsible for a parent's life and condition. A child cannot cure a parent's addiction, restore their desire to live, or make them stop drinking and hurting themselves through good behavior.
+Now I understand that an adult is responsible for their own life and condition. A child cannot cure a parent's addiction, restore their desire to live, or make them stop drinking and hurting themselves through good behavior.
 
 But I lived for a long time as if I had to do exactly that.
 
@@ -170,7 +170,7 @@ The fact can be anything. But the inner verdict is already prepared.
 
 Today, another person may simply refuse you, disagree with you, or choose someone else. But inside, the refusal can sometimes feel much stronger, as if you were being thrown out and left alone.
 
-This reaction may have formed in childhood. A child depends completely on adults and fears being abandoned, thrown out of the house, or left without protection. For a child, being left without adults means losing the ability to survive.
+This reaction may have formed in childhood. A child depends completely on adults and fears being abandoned, thrown out of the house, or left without protection. For a child, being left without adults can feel like a threat to survival.
 
 As an adult, a person can live independently and handle difficulties. But an old childhood reaction can switch on before they have time to realize that they are safe now.
 
@@ -184,13 +184,13 @@ That is why advice such as "don't take it personally" or "just forget it" usuall
 
 Now I can see that for many years I tried to get from other people what I had not received in childhood.
 
-I wanted my friends to see me as one of them. I wanted their respect and admiration. I wanted them to say I was impressive. I wanted to be the only and most important person to a woman. I wanted to achieve, win, know a lot, and appear strong.
+I wanted my friends to see me as one of them. I wanted their respect and admiration. I wanted them to say I was impressive. I wanted to be the most important person in a woman's life. I wanted to achieve, win, know a lot, and appear strong.
 
 In simple terms, I was searching the whole world for confirmation:
 
 > You are needed. You are good. We will not leave you.
 
-When I felt accepted, approved of, and safe from being left alone, I calmed down for a while. But soon I started looking for proof that I mattered again.
+When I felt accepted, approved of, and secure in a relationship, I calmed down for a while. But soon I started looking for proof that I mattered again.
 
 A friend can be busy with their own life. A woman can disagree with me. A manager can refuse my request. Almost no one may react to a social-media post. Someone may choose another person.
 
@@ -200,7 +200,7 @@ The problem was that I constantly needed other people's acceptance, approval, an
 
 But no one can give that guarantee. I cannot please everyone or be right for everyone.
 
-As long as my attitude toward myself depended on other people's opinions and treatment, I depended on their decisions.
+As long as my sense of worth depended on other people's opinions and treatment, I depended on their decisions.
 
 ## Another Person's Attitude Does Not Define Me
 
@@ -220,7 +220,7 @@ What can I do now as an adult that I could not do as a child?
 
 The task is not to force yourself to believe that you are the most wonderful person in the world. The important thing is to notice that an old fear has appeared in a present-day situation, even though you now have adult options: you can refuse, leave, protect yourself, ask for help, or choose different people to be around.
 
-## One Person's Attitude Does Not Represent Everyone's Attitude
+## One Person's Rejection Does Not Mean Everyone Rejects Me
 
 As a child, Mom was the most important person in my life. So I experienced her rejection as if I were not needed by anyone at all.
 
