@@ -86,7 +86,7 @@ I felt I had to earn love, respect, and the right to belong. I had to be funny. 
 
 I was not allowed to simply stop and rest. Anxiety would rise immediately: You are doing nothing. You are lazy again. You are wasting time. You will fail.
 
-I tried to free myself from that tension in different ways: alcohol, drugs, relationships, shopping, new businesses, training, and achievements. For a while, things felt easier. Alcohol and drugs seemed to switch off the alarm: I could meet people, dance, speak in public, and act freely. A new goal gave me the feeling that this time I would prove to everyone that I was worth something.
+I tried to free myself from that tension in different ways: alcohol, drugs, relationships, shopping, new businesses, personal-development courses, and achievements. For a while, things felt easier. Alcohol and drugs seemed to switch off the alarm: I could meet people, dance, speak in public, and act freely. A new goal gave me the feeling that this time I would prove to everyone that I was worth something.
 
 But the effect wore off, and the anxiety returned.
 
@@ -118,9 +118,9 @@ I will tell these events from two perspectives. First, I will show how I experie
 
 In this book, you will see why an adult can feel small and helpless again in a tense situation; why it can be hard to relax, say no, name a price, talk about yourself, speak in front of people, or allow yourself to make a mistake. You will also understand why reaching a goal can bring only temporary relief when a person uses the result to prove their own worth.
 
-Most importantly, you will see how to regain your inner grounding, hear your true self, and begin to live from happiness, interest, and your own desire instead of fear, guilt, and the need to prove something.
+Most importantly, you will see how to regain your inner grounding, hear your true self, and begin to act from inner happiness, curiosity, and genuine desire instead of fear, guilt, and the need to prove something.
 
-I do not promise that the past will disappear. It is part of my story. But my story is not my entire identity, and it is not a sentence handed down to my future.
+I do not promise that the past will disappear. It is part of my story. But my story is not my entire identity, and it does not have to determine my future.
 
 I am not there anymore.
 
@@ -132,7 +132,7 @@ My life is happening now.
 
 ## Part I. How the Prison of the Past Is Built
 
-Here I will show how a child adapts to unpredictability, rejection, and control. Each chapter connects a childhood event with a conclusion about oneself, a habitual defense, and the way it appears in adult life.
+Here I will show how a child adapts to unpredictability, rejection, and control. Each chapter connects a childhood event with a conclusion about oneself, a habitual protective response, and the way it appears in adult life.
 
 ## Chapter 1. The Home Where Relaxing Was Not Safe
 
@@ -144,7 +144,7 @@ I simply ran around the yard, played with other children, climbed trees, and loo
 
 I did not wonder whether I was good or bad. I did not ask myself whether I deserved to play and be happy. I did not compare myself with other people. I belonged to myself - although, of course, I did not have those words for it then.
 
-I was simply living.
+I was just living.
 
 That state matters to me now. It shows that the living person I was came before the fear and constant self-evaluation. I was not perfect, perfectly behaved, or convenient. I was an ordinary child who fooled around, made faces, talked nonsense, and explored the world.
 
@@ -154,7 +154,7 @@ More precisely, my understanding of it changed. I gradually learned that being n
 
 ### When a Child Has to Watch the Adult
 
-One of my first memories like this is from when I was about six. My mother and I went to visit someone. She drank heavily there, and because of her behavior, we were asked to leave.
+One of my first memories like this is from when I was about six. My mother and I went to visit someone. She got drunk there, and because of her behavior, we were asked to leave.
 
 It seems they wanted her to leave. But a child cannot say, "Those are your adult problems. I will stay here safely." I had to go with her.
 
@@ -166,7 +166,7 @@ Around the same age, something else happened. The kindergarten held a New Year's
 
 An adult might look at this and say, "You made it home, didn't you? Nothing terrible happened."
 
-But a child's reactions begin forming while danger is still being expected. The child does not know what will happen next, but is already afraid and does not know how to protect himself.
+But a child's reactions begin forming while they are still expecting danger. The child does not know what will happen next, but is already afraid and does not know how to protect himself.
 
 Instead of walking calmly beside my mother, looking around, and thinking about my own things, I had to control an adult. Would she fall? Would she get lost? Would something else happen?
 
@@ -204,7 +204,7 @@ I cannot reconstruct every everyday detail. I think there was less food because 
 
 My mother's drinking became more severe. She drank when my grandmother was alive too, but as I remember it, she did not let herself act out so openly or threaten suicide. After my grandmother's death, it was as if the force holding things back was gone.
 
-Home stopped being a place where I could come in and breathe out.
+Home stopped being a place where I could come home and relax.
 
 I did not know when my mother would return, what state she would be in, or what would begin after she came home. An ordinary evening could end in shouting, threats, or my having to rescue her. I had to stay ready all the time.
 
@@ -214,7 +214,7 @@ While you are relaxed, you might miss an important signal.
 
 So the body stays on alert even during quiet moments.
 
-### The Sense of Danger Was Not Caused Only by Alcohol
+### The Danger Was Not Only About Alcohol
 
 I did not feel in danger only when my mother had been drinking.
 
@@ -299,7 +299,7 @@ At the same time, they are much worse at noticing their own feelings, desires, a
 
 They can read from a manager's face that he is unhappy, but fail to notice their own tension. They guess what their partner wants in advance, but do not know what they want themselves. They plan for ten unpleasant scenarios and miss the day that is happening now.
 
-### Why I Could Not Simply Breathe Out
+### Why I Could Not Simply Relax
 
 People often say: relax, let go of control, stay in the present moment.
 
